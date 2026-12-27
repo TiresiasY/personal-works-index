@@ -111,7 +111,7 @@ function encodeFile(text) {
 }
 
 async function readLibrary(env) {
-  const rawUrl = `https://raw.githubusercontent.com/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/main/library.json`;
+  const rawUrl = `https://raw.githubusercontent.com/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/main/library.json?rev=${Date.now()}`;
   const response = await fetch(rawUrl, { headers: { "Cache-Control": "no-cache" } });
   if (!response.ok) throw new Error(`Could not read library.json (${response.status})`);
   // Use the exact bytes shown to the editor for Git's optimistic concurrency check.
@@ -162,7 +162,7 @@ async function handle(request, env) {
       const user = await requireEditor(tokens.access_token, env);
       if (!user) return new Response(null, { status: 302, headers: { Location: `${editorUrl}?auth=denied`, "Set-Cookie": "pwi_oauth=; HttpOnly; Secure; SameSite=Lax; Path=/auth/callback; Max-Age=0" } });
       const params = new URLSearchParams({ github_access_token: tokens.access_token, github_refresh_token: tokens.refresh_token || "", github_expires_in: String(tokens.expires_in || 28800) });
-      return new Response(null, { status: 302, headers: { Location: `${editorUrl}#${params}`, "Set-Cookie": "pwi_oauth=; HttpOnly; Secure; SameSite=Lax; Path=/auth/callback; Max-Age=0", "Cache-Control": "no-store" } });
+      return new Response(null, { status: 302, headers: { Location: `${editorUrl}?v=${Date.now()}#${params}`, "Set-Cookie": "pwi_oauth=; HttpOnly; Secure; SameSite=Lax; Path=/auth/callback; Max-Age=0", "Cache-Control": "no-store" } });
     } catch (error) {
       return new Response(null, { status: 302, headers: { Location: `${editorUrl}?auth=failed`, "Set-Cookie": "pwi_oauth=; HttpOnly; Secure; SameSite=Lax; Path=/auth/callback; Max-Age=0" } });
     }
