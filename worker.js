@@ -100,12 +100,6 @@ async function requireEditor(token, env) {
   return user.login === env.ALLOWED_LOGIN ? user : null;
 }
 
-function decodeFile(content) {
-  const compact = content.replace(/\s/g, "");
-  const bytes = Uint8Array.from(atob(compact), (character) => character.charCodeAt(0));
-  return new TextDecoder().decode(bytes);
-}
-
 function encodeFile(text) {
   const bytes = new TextEncoder().encode(text);
   let binary = "";
@@ -116,19 +110,21 @@ function encodeFile(text) {
   return btoa(binary);
 }
 
-async function readLibrary(env, token = "") {
-  if (!token) {
-    const rawUrl = `https://raw.githubusercontent.com/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/main/library.json`;
-    const rawResponse = await fetch(rawUrl, { headers: { "Cache-Control": "no-cache" } });
-    if (!rawResponse.ok) throw new Error(`Could not read library.json (${rawResponse.status})`);
-    return { data: await rawResponse.json(), sha: "" };
-  }
-  const path = `/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/contents/library.json`;
-  const response = await githubRequest(path, token);
+async function readLibrary(env) {
+  const rawUrl = `https://raw.githubusercontent.com/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/main/library.json`;
+  const response = await fetch(rawUrl, { headers: { "Cache-Control": "no-cache" } });
   if (!response.ok) throw new Error(`Could not read library.json (${response.status})`);
-  const file = await response.json();
-  return { data: JSON.parse(decodeFile(file.content)), sha: file.sha };
+  // Use the exact bytes shown to the editor for Git's optimistic concurrency check.
+  const bytes = new Uint8Array(await response.arrayBuffer());
+  const header = new TextEncoder().encode("blob " + bytes.length + "\0");
+  const blob = new Uint8Array(header.length + bytes.length);
+  blob.set(header);
+  blob.set(bytes, header.length);
+  const digest = await crypto.subtle.digest("SHA-1", blob);
+  const sha = Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2, "0")).join("");
+  return { data: JSON.parse(new TextDecoder().decode(bytes)), sha };
 }
+
 async function handle(request, env) {
   const url = new URL(request.url);
   const cors = corsHeaders(request, env);
@@ -156,18 +152,19 @@ async function handle(request, env) {
   }
 
   if (url.pathname === "/auth/callback" && request.method === "GET") {
+    const editorUrl = new URL("/" + env.GITHUB_REPO + "/", env.EDITOR_ORIGIN).href;
     const saved = await readStateCookie(cookie(request, "pwi_oauth"), env);
     if (!saved || saved.state !== url.searchParams.get("state") || !url.searchParams.get("code")) {
-      return new Response(null, { status: 302, headers: { Location: `${env.EDITOR_ORIGIN}/?auth=failed`, "Set-Cookie": "pwi_oauth=; HttpOnly; Secure; SameSite=Lax; Path=/auth/callback; Max-Age=0" } });
+      return new Response(null, { status: 302, headers: { Location: `${editorUrl}?auth=failed`, "Set-Cookie": "pwi_oauth=; HttpOnly; Secure; SameSite=Lax; Path=/auth/callback; Max-Age=0" } });
     }
     try {
       const tokens = await githubTokenRequest({ grant_type: "authorization_code", code: url.searchParams.get("code"), redirect_uri: `${url.origin}/auth/callback`, code_verifier: saved.verifier }, env);
       const user = await requireEditor(tokens.access_token, env);
-      if (!user) return new Response(null, { status: 302, headers: { Location: `${env.EDITOR_ORIGIN}/?auth=denied`, "Set-Cookie": "pwi_oauth=; HttpOnly; Secure; SameSite=Lax; Path=/auth/callback; Max-Age=0" } });
+      if (!user) return new Response(null, { status: 302, headers: { Location: `${editorUrl}?auth=denied`, "Set-Cookie": "pwi_oauth=; HttpOnly; Secure; SameSite=Lax; Path=/auth/callback; Max-Age=0" } });
       const params = new URLSearchParams({ github_access_token: tokens.access_token, github_refresh_token: tokens.refresh_token || "", github_expires_in: String(tokens.expires_in || 28800) });
-      return new Response(null, { status: 302, headers: { Location: `${env.EDITOR_ORIGIN}/#${params}`, "Set-Cookie": "pwi_oauth=; HttpOnly; Secure; SameSite=Lax; Path=/auth/callback; Max-Age=0", "Cache-Control": "no-store" } });
+      return new Response(null, { status: 302, headers: { Location: `${editorUrl}#${params}`, "Set-Cookie": "pwi_oauth=; HttpOnly; Secure; SameSite=Lax; Path=/auth/callback; Max-Age=0", "Cache-Control": "no-store" } });
     } catch (error) {
-      return new Response(null, { status: 302, headers: { Location: `${env.EDITOR_ORIGIN}/?auth=failed`, "Set-Cookie": "pwi_oauth=; HttpOnly; Secure; SameSite=Lax; Path=/auth/callback; Max-Age=0" } });
+      return new Response(null, { status: 302, headers: { Location: `${editorUrl}?auth=failed`, "Set-Cookie": "pwi_oauth=; HttpOnly; Secure; SameSite=Lax; Path=/auth/callback; Max-Age=0" } });
     }
   }
 
