@@ -935,8 +935,8 @@
     "relations": [
       {
         "targetId": "movie-54",
-        "type": "待确认",
-        "source": "同名作品候选"
+        "type": "直接改编",
+        "source": "手动编辑"
       }
     ]
   },
@@ -2831,7 +2831,13 @@
     "comment": "沉默 流亡与机智 它们是我的美学",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-861",
+        "type": "结构的相似性",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-157",
@@ -4500,7 +4506,13 @@
     "comment": "悲剧写的是真的好啊！世界是个傻瓜剧院",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-384",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-252",
@@ -4951,7 +4963,13 @@
     "comment": "无论从哪个剖面而言都充满着蹉跎的故事，管家尽管避重就轻，执着于工作方面的细节，但是这样的回忆本身已代表了来自内心深处的认同压力，本身的犹疑与自我欺骗，因为哪怕面对自己，史蒂文斯也是那位掌控全局的管家",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-149",
+        "type": "直接改编",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-278",
@@ -5979,7 +5997,13 @@
     "comment": "在有节奏的笛声、嗡嗡声、咔哒声和敲击声中，我感到了一种与地球上所有已知的恐怖都截然不同的惊骇——与个人的恐惧毫无关联，这是种对于我们这个星球的客观意义上的怜悯，因为在它的深处隐藏着这样的恐怖，而这种恐怖远远超出这些如同大神潘演奏出的刺耳杂音带来的效果。",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-304",
+        "type": "直接改编",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-337",
@@ -7202,7 +7226,13 @@
     "comment": "好看！帕克的英式幽默可谓掌握反讽的精髓，跟JO1一样具有古典戏剧感的小说，下级酒馆、密不透风的城市、兄弟之间的过往。不过比起战争虚无又匆匆走过的影子，我最喜欢看他花大篇幅写铸剑、造机械的情景。",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "tv-20",
+        "type": "叙事设置",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-410",
@@ -10368,24 +10398,6 @@
     "relations": []
   },
   {
-    "id": "book-618",
-    "title": "呼吸秋千",
-    "form": "书籍",
-    "formKey": "book",
-    "info": "isbn:9787214064516 pub_year:2010 release_date:2010-10 author:[德] 赫塔·米勒",
-    "links": [
-      "https://neodb.social/book/51x4OGgalu9uD5U6iFghYo",
-      "https://book.douban.com/subject/5264480/",
-      "https://www.goodreads.com/book/show/60682473"
-    ],
-    "date": "2023-12-01T05:53:04.213674+00:00",
-    "rating": "10",
-    "comment": "看完后，我觉得我心里也有一个饥饿天使和一个无动于衷的人。",
-    "tags": [],
-    "reviews": [],
-    "relations": []
-  },
-  {
     "id": "book-619",
     "title": "鸽子",
     "form": "书籍",
@@ -10916,43 +10928,6 @@
     "date": "2024-02-13T01:36:31+00:00",
     "rating": "8",
     "comment": "我觉得根本问题还是人的孤独，尽管这很难称得上是一个解释",
-    "tags": [],
-    "reviews": [],
-    "relations": []
-  },
-  {
-    "id": "book-660",
-    "title": "公羊的节日",
-    "form": "书籍",
-    "formKey": "book",
-    "info": "isbn:9787020159192 pub_year:2021 release_date:2021-06 author:[秘鲁] 马里奥·巴尔加斯·略萨",
-    "links": [
-      "https://neodb.social/book/1Bbrt0xptxAZQTLcUKYkGe",
-      "https://www.goodreads.com/book/show/113637457",
-      "https://book.douban.com/subject/34933181/"
-    ],
-    "date": "2024-02-13T01:37:47+00:00",
-    "rating": "10",
-    "comment": "欠了太多没标，这本是23年5月读的。真要看独裁政治还是得看拉美人写……",
-    "tags": [],
-    "reviews": [],
-    "relations": []
-  },
-  {
-    "id": "book-661",
-    "title": "弗兰妮与祖伊",
-    "form": "书籍",
-    "formKey": "book",
-    "info": "isbn:9787544766746 pub_year:2018 release_date:2018-10 author:[美] J. D. 塞林格",
-    "links": [
-      "https://neodb.social/book/73LxMbwSYynNwVcVMfbuM6",
-      "https://book.douban.com/subject/26905154/",
-      "https://www.goodreads.com/book/show/59235628",
-      "https://eggplant.place/book/7kC6W6w9qlkGn9rDg4YMz7"
-    ],
-    "date": "2024-02-13T01:39:33+00:00",
-    "rating": "8",
-    "comment": "",
     "tags": [],
     "reviews": [],
     "relations": []
@@ -13102,7 +13077,13 @@
     "comment": "略萨27岁的第一部作品，有人就是为长篇小说而生的……我又要说了，这是拉丁美洲版的牯岭街，校园里的暴力化身，见过监狱、妓女，犯过无数他不在意的罪行，面对庞大的黑色之物，知道自己无法获得要求的那一种命运，也只能把那张正面写着真相，反面写着遥远的地方、遥远的女人“诞下一女”的纸条彻底撕碎，最终美洲豹和甘博亚中尉告别的场面实在太出色了，好像我也能感到秘鲁炎热的空气，停留的风，无形的手把正义送往边疆，在时间里它自然就会消退了。发条橙的末尾，Alex也过上了幸福的生活，像诗人和美洲豹一样，回到尘世的庇护里，但只有他们不会遗忘死去的人的面容。P.S. 这时候还能看出来学福克纳，但转场已经有后来酒吧长谈的影子了",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-256",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-840",
@@ -13373,9 +13354,9 @@
     "reviews": [],
     "relations": [
       {
-        "targetId": "movie-431",
-        "type": "待确认",
-        "source": "同名作品候选"
+        "targetId": "book-156",
+        "type": "结构的相似性",
+        "source": "手动编辑"
       }
     ]
   },
@@ -14144,7 +14125,13 @@
     "comment": "看完此书，耗费大约零点几毫米铅芯评：岸边露伴应该同果心居士一样在人间消失……雪女的故事被黑泽明捡拾后，变为了献给意识的凯歌，而原本这些描述仅呈现一种透过某个孔洞窥看万花筒般的世界的情趣",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-344",
+        "type": "直接改编",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-923",
@@ -14487,8 +14474,8 @@
     "relations": [
       {
         "targetId": "movie-369",
-        "type": "待确认",
-        "source": "同名作品候选"
+        "type": "直接改编",
+        "source": "手动编辑"
       }
     ]
   },
@@ -18316,8 +18303,8 @@
     "relations": [
       {
         "targetId": "book-51",
-        "type": "待确认",
-        "source": "同名作品候选"
+        "type": "直接改编",
+        "source": "手动编辑"
       }
     ]
   },
@@ -18671,7 +18658,13 @@
     "comment": "",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-256",
+        "type": "共有的人物原型",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-70",
@@ -19459,7 +19452,13 @@
     "comment": "太精彩了。以下事实让我感到发自内心的恐惧：看到alex的暴力和色情片段，我很明显被唤起；我们仍没有找到对待反社会人格罪犯的合理方法；",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-256",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-107",
@@ -20343,7 +20342,13 @@
     "comment": "今年看的最喜欢的一部 终于可以这么说了",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-277",
+        "type": "直接改编",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-150",
@@ -22132,6 +22137,11 @@
         "targetId": "book-829",
         "type": "分岔轨迹",
         "source": "评论中明确标出的作品名"
+      },
+      {
+        "targetId": "movie-303",
+        "type": "批评 / 回应",
+        "source": "手动编辑"
       }
     ]
   },
@@ -22225,7 +22235,23 @@
     "comment": "oh captain",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-69",
+        "type": "共有的人物原型",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "book-839",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "movie-106",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-257",
@@ -22875,7 +22901,13 @@
     "comment": "1. 邵导或许想走杨德昌的路，靠群像勾勒出一些淡淡的、破碎的（或悬浮在空中的）幻梦。这种靠对话撑起来的叙事，节奏必须很扎实，但镜头上应该留空间，好东西的质感还是太密了；而且，在台湾，当时尽管也有白色恐怖，很多东西都是有答案的，不会像那篇被恶意举报的文章一样，只能作为暗线发布出去……\n2. 跟爱情神话比，这部有非常多新上海人的影子，比如文化消费，比如从黄浦迁移到徐汇的拍摄场地（认出来这条路在哪里的时候我真笑死了！），但这仍然是一个比较精英化的城市空间，是进步主义的小圈子里会共同欣赏的作品。可能因为那种把阶级像千层蛋糕一样切出来的策略已经不流行了吧，很可惜的事情\n3. 结尾非常有意思，因为各人其实都有一些要面对的生活，但大家选择在一种回到童年的眩晕中短暂地沉浸，一方面，这种童年当然是去性别化的，更重要的是，它是去创伤化、不带有任何的“我”与“他人”之分的，所以，把结尾设定成轻喜剧，就意味着这部影片毫无疑问是商业化的",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-247",
+        "type": "批评 / 回应",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-304",
@@ -22903,6 +22935,11 @@
         "targetId": "movie-324",
         "type": "待确认",
         "source": "评论中明确标出的作品名"
+      },
+      {
+        "targetId": "book-336",
+        "type": "直接改编",
+        "source": "手动编辑"
       }
     ]
   },
@@ -23336,7 +23373,13 @@
     "comment": "事实证明黑泽明到了80岁也仍然没放弃早年透露出的感伤主义……但从色彩和镜头上来说绝对是极致的作品，他是真正适合雕琢和场面调度的那类导演。古典的部分最好，其次是末日危机，战争反思、艺术创想和乌托邦世界反倒显得说教意味过于明显了。",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-922",
+        "type": "直接改编",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-345",
@@ -23664,8 +23707,8 @@
     "relations": [
       {
         "targetId": "book-948",
-        "type": "待确认",
-        "source": "同名作品候选"
+        "type": "直接改编",
+        "source": "手动编辑"
       }
     ]
   },
@@ -23795,7 +23838,18 @@
     "comment": "恐怖片…………人脸大特写和静物，在镜头下竟然没有任何区别，各种表情，像被闪电击中一样变成猩红的轮廓，它的精神内核毫无疑问是：King Lear",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-251",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "movie-452",
+        "type": "批评 / 回应",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-386",
@@ -24344,13 +24398,7 @@
     "comment": "总体来说，有点无聊……因为太套路化了，关于热爱的寄托，无处表达，乐器是身体的延伸，情欲与驯化，但景别不错，无论是大海还是丛林",
     "tags": [],
     "reviews": [],
-    "relations": [
-      {
-        "targetId": "book-861",
-        "type": "待确认",
-        "source": "同名作品候选"
-      }
-    ]
+    "relations": []
   },
   {
     "id": "movie-432",
@@ -24718,7 +24766,13 @@
     "comment": "伍迪艾伦别抄伯格曼了，就是说伯格曼在我看来的魅力点是什么呢？他承认，他承认在家庭里人最后走向的是用物的关系对待彼此，剩余的唯一情感仅仅是蔑视，这是受到逼迫后诞生的对策，否则对方和自我的形态都会走向对概念的寄生，关系被抽干成零和博弈，某个人就是卡住一切运转的人，罪恶的vulgar的仪式也是洗涤的仪式，所以我觉得伯格曼拍的话到Joey在舞会上的那个眼神就会结束了，成为母亲的阴影就是她最深的恐惧，跟随着她走进海洋是这种本该隐而不显的不安的画蛇添足……",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-384",
+        "type": "批评 / 回应",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-453",
@@ -25129,7 +25183,13 @@
     "comment": "运镜上跟苦月亮有同一种风格，明明是一个一眼望到头的空间，两侧各拍摄一遍，如同镜像一般展开，租客作为一个新来者进入牢固的社群，人们却没有留出让他真正栖身的空间，前任房客的痕迹与无中生有的侵扰，修理工的大笑声就像Brain Damage的结尾，在酒醉的朦胧中，男主询问我从何时起将不会是我自己？砍下我的胳膊，取出我的内脏，砍下我的头……正是木乃伊的制作流程，埃及人如此痴迷于死亡，希望他们的君主继续统治下去，但死亡是没有疆域的，也远非一个asylum",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "music-1",
+        "type": "叙事设置",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-474",
@@ -25333,7 +25393,13 @@
     "comment": "道具制作得十分精巧，老派恐怖片独有的节奏——全部情节为讲好这个故事服务",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-516",
+        "type": "叙事设置",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-483",
@@ -25922,7 +25988,13 @@
     "comment": "每个人报军衔的设计令人想起怪形里的验血桥段（同样有一个近乎独裁的领导者），古宅和作为诱饵的简讯元素其实还蛮常见，但blink you’ll miss it用得出彩，这才发现，在我心里已经没有能超越全金属外壳的战争片了……",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-482",
+        "type": "叙事设置",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-517",
@@ -26573,7 +26645,13 @@
     "comment": "补标。",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-409",
+        "type": "叙事设置",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "tv-21",
@@ -27492,7 +27570,13 @@
     "comment": "昨日情歌",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-473",
+        "type": "叙事设置",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "music-2",
