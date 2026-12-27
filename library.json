@@ -1502,24 +1502,6 @@
     "relations": []
   },
   {
-    "id": "book-82",
-    "title": "看不见的城市",
-    "form": "书籍",
-    "formKey": "book",
-    "info": "isbn:9787544700603 pub_year:2006 release_date:2006-08 author:[意] 伊塔洛·卡尔维诺",
-    "links": [
-      "https://neodb.social/book/5Tnqv00ZIPjbmdPZMMpCdx",
-      "https://book.douban.com/subject/1863930/",
-      "https://www.goodreads.com/book/show/36099621"
-    ],
-    "date": "2018-08-06T15:08:03+00:00",
-    "rating": "10",
-    "comment": "我的梦。",
-    "tags": [],
-    "reviews": [],
-    "relations": []
-  },
-  {
     "id": "book-83",
     "title": "你一定爱读的极简欧洲史",
     "form": "书籍",
@@ -5477,6 +5459,11 @@
         "targetId": "movie-419",
         "type": "叙事设置",
         "source": "手动编辑"
+      },
+      {
+        "targetId": "book-596",
+        "type": "Bloom 式影响",
+        "source": "手动编辑"
       }
     ]
   },
@@ -6136,7 +6123,13 @@
     "comment": "The Lunatic is on the grass. The lunatic is in my mind。对于旋转功能障碍的解释，原来主角一直只能感受不可逆的时间…融入其中的真实细节让这个游戏更加有趣。",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "music-1",
+        "type": "共有的人物原型",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-346",
@@ -10113,7 +10106,13 @@
     "comment": "伟大的作品，虽然翻译一般。华莱士是那种从一盒拼图里挑走两块，然后不动声色地让你拼回去的人。甚至在概念上，分析性瘫痪，环形聚变和选择神殿，关于网球的任何一个理论拿出来就能写一本书，但我知道它们只应该出现在这里",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-307",
+        "type": "Bloom 式影响",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-597",
@@ -22201,7 +22200,13 @@
     "comment": "",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-530",
+        "type": "叙事设置",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-250",
@@ -26194,7 +26199,13 @@
     "comment": "为什么李沧东能把电影拍烂的元素（摇曳的竹林，referred to卧虎藏龙，私有的海域，查阅奢侈品价格，性挫败之后的替代，科技企业家代表的自由）重新组合，然后真正地讲一个层峦叠嶂，最终圆融完满的好故事？描绘软弱的人是勇敢的，描绘不和解的人则理解了和解仅仅在坚持之后才会以最无关紧要的方式浮现……是不可贪恋，因为明月映在所有能盛下它倒影的地方",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-249",
+        "type": "叙事设置",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-531",
@@ -27632,6 +27643,11 @@
       {
         "targetId": "movie-473",
         "type": "叙事设置",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "book-345",
+        "type": "共有的人物原型",
         "source": "手动编辑"
       }
     ]
