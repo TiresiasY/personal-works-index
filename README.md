@@ -1,8 +1,8 @@
 # Personal Works Index
 
-The page is published through GitHub Pages. `library.json` is the canonical data file. The repository and site are public, including the review text in the records.
+The site is published with GitHub Pages. `library.json` is the canonical dataset. The repository and page are public, including all review text.
 
-## Preview on this computer
+## Preview locally
 
 ```sh
 python3 build.py
@@ -13,12 +13,12 @@ Open <http://localhost:8000>.
 
 ## Update the public page
 
-1. In the page, select **导出备份**. The downloaded JSON contains the complete current library, including edits, imported entries, and links.
-2. Replace this repository's `library.json` with that file.
-3. Commit and push the change to `main`. GitHub Actions rebuilds and republishes the page automatically.
+1. In the app, choose **导出备份**. The downloaded JSON contains the entire current library, including edited records and references.
+2. Replace this repository's `library.json` with the downloaded file.
+3. Commit and push the change to `main`. GitHub Actions rebuilds and deploys the page.
 
-You can replace `library.json` from a local Git clone, using GitHub Desktop, or upload the file in the GitHub repository's **Add file → Upload files** page. The last option lets GitHub build the page without installing tools locally.
+For local Git updates, use a clone of this repository in GitHub Desktop or another Git client. You can also upload the replacement `library.json` through the repository's **Add file → Upload files** page.
 
 ## First deployment
 
-The workflow in `.github/workflows/pages.yml` builds the page and deploys on every push to `main`. In repository **Settings → Pages**, choose **GitHub Actions** as the source.
+The workflow at `.github/workflows/publish.yml` deploys on every push to `main`. GitHub Pages is configured to use **GitHub Actions** as the source.
