@@ -179,7 +179,7 @@ async function handle(request, env) {
     }
   }
 
-  if (url.pathname === "/api/library" && request.method === "GET") {
+  if (url.pathname === "/api/library" && request.method === "GET" && !request.headers.has("Authorization")) {
     try {
       return json(await readLibrary(env), 200, cors);
     } catch (error) {
@@ -193,6 +193,18 @@ async function handle(request, env) {
   const token = authorization.startsWith("Bearer ") ? authorization.slice(7) : "";
   const user = await requireEditor(token, env);
   if (!user) return json({ error: "unauthorized" }, 401, cors);
+
+  if (url.pathname === "/api/library" && request.method === "GET") {
+    const base = `/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}`;
+    const meta = await githubRequest(base + "/contents/library.json?ref=main", token);
+    if (!meta.ok) return json({ error: "metadata_unavailable" }, 502, cors);
+    const { sha } = await meta.json();
+    const file = await githubRequest(base + "/git/blobs/" + sha, token, {
+      headers: { Accept: "application/vnd.github.raw+json" },
+    });
+    if (!file.ok) return json({ error: "revision_unavailable" }, 502, cors);
+    return json({ data: await file.json(), sha }, 200, cors);
+  }
 
   if (url.pathname === "/api/session" && request.method === "GET") return json({ login: user.login }, 200, cors);
 
