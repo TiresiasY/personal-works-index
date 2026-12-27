@@ -1,6 +1,7 @@
 name = "personal-works-index-editor"
 main = "worker.js"
 compatibility_date = "2026-12-27"
+account_id = "2dc7f2e5e73290083967f80679095583"
 
 [vars]
 EDITOR_ORIGIN = "https://tiresiasy.github.io"
