@@ -8618,7 +8618,13 @@
     "comment": "感觉悦子会很适合史密斯的big mouth strikes again作为配乐。言归正传，在死亡和绝望面前，不为所动并认为什么也没有发生的姿态，正是悦子的幸福所在吧。当她把手放到火上炙烤的时候，立刻闪回了阿玛兰妲同样平静的身影，由嫉妒塑造的女人们……",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "music-3",
+        "type": "共有的人物原型",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-507",
@@ -27326,7 +27332,13 @@
     "comment": "The hand that rocks the cradle, my forever best",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-506",
+        "type": "共有的人物原型",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "music-4",
