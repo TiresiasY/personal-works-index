@@ -1,0 +1,9 @@
+name = "personal-works-index-editor"
+main = "worker.js"
+compatibility_date = "2026-12-27"
+
+[vars]
+EDITOR_ORIGIN = "https://tiresiasy.github.io"
+ALLOWED_LOGIN = "TiresiasY"
+GITHUB_OWNER = "TiresiasY"
+GITHUB_REPO = "personal-works-index"
