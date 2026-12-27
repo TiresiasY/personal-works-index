@@ -117,13 +117,18 @@ function encodeFile(text) {
 }
 
 async function readLibrary(env, token = "") {
+  if (!token) {
+    const rawUrl = `https://raw.githubusercontent.com/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/main/library.json`;
+    const rawResponse = await fetch(rawUrl, { headers: { "Cache-Control": "no-cache" } });
+    if (!rawResponse.ok) throw new Error(`Could not read library.json (${rawResponse.status})`);
+    return { data: await rawResponse.json(), sha: "" };
+  }
   const path = `/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/contents/library.json`;
   const response = await githubRequest(path, token);
   if (!response.ok) throw new Error(`Could not read library.json (${response.status})`);
   const file = await response.json();
   return { data: JSON.parse(decodeFile(file.content)), sha: file.sha };
 }
-
 async function handle(request, env) {
   const url = new URL(request.url);
   const cors = corsHeaders(request, env);
