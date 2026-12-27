@@ -4848,7 +4848,13 @@
     "comment": "",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-267",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-274",
@@ -22201,7 +22207,13 @@
     "comment": "9/10，几个从山上俯拍的镜头的确有黑泽明的味道，但宽恕/忏悔/让人犯罪的目的是让人意识到彼此的罪，一泓泉水洗净了一切，却是莎士比亚那场暴风雨的延伸和再现",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-273",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-268",
