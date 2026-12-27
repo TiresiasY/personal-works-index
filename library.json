@@ -19800,7 +19800,7 @@
     "id": "movie-130",
     "title": "2001太空漫游",
     "form": "电影",
-    "formKey": 1,
+    "formKey": "movie",
     "info": "imdb:tt0062622 year:1968 director:/person/2Gg0SNdUpsHY5Rpw4BkBVy",
     "links": [
       "https://neodb.social/movie/1RX2ikFCBoIpTsQPph7B7I",
