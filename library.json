@@ -227,7 +227,13 @@
     "comment": "",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-192",
+        "type": "分岔轨迹",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-14",
@@ -3525,7 +3531,23 @@
     "comment": "",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-981",
+        "type": "分岔轨迹",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "book-13",
+        "type": "分岔轨迹",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "movie-18",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-193",
@@ -6457,7 +6479,13 @@
     "comment": "这个嵌套结构确实具有模糊现实之感，内聚焦后视镜的经典之作，不过依然感觉心理分析小说极为容易偏到感伤主义的方向。",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-961",
+        "type": "Bloom 式影响",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-363",
@@ -9318,7 +9346,13 @@
     "comment": "难得看纳博科夫写如此平易近人的文字（没有讽刺他的意思），远方的灯火，床头油画中的小径，让旅行这个词滑过舌尖，它确实有着天鹅绒样的质地。对我而言，他的男主角可以分为两类，一类让人嫉妒，如马丁和凡，在泥沙俱下的生活中，清醒地拥抱欲望，享受女人金棕色的脊背和肩胛，流水般叮咚作响的激情，同时又沉静炽烈地远观着世界，注定要前往一个更遥远的世界……另一类让人恐惧，如金波特和卢宁，不如说他们更像是前者走了样的投影，在见到他们时，就能预感到荒谬但无可避免的结局。",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-1046",
+        "type": "分岔轨迹",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-541",
@@ -10149,6 +10183,11 @@
       {
         "targetId": "book-307",
         "type": "Bloom 式影响",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "book-900",
+        "type": "批评 / 回应",
         "source": "手动编辑"
       }
     ]
@@ -11002,7 +11041,13 @@
     "comment": "挺久没见过这种不玩弄结构、修辞，以概念作为武器的作品了。它的情节很简单，也很晦涩，不如华莱士那样眼花缭乱，但后者显然学会了其中每个cell内不断延伸的故事，就连末尾的救赎也学到了。因为美国式的世界里其实是没有个体性的，我也对人物的符号化宽容一些吧：）",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-900",
+        "type": "批评 / 回应",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-664",
@@ -14003,7 +14048,23 @@
     "comment": "Assorted fragments with astonishing insights, a masterpiece that will definitely make natives feel correctly insulted. 读的时候，无数电影和小说的场景从我眼前划过，DFW，德里罗，开罗紫丁香，我甚至不愿意用民族性概括这个，这就是现代性本身，原始，肤浅，实现你的一切愿望，只有一个天堂。\n最后：I read this for Bateman and get what I want.",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-203",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "book-596",
+        "type": "批评 / 回应",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "book-662",
+        "type": "批评 / 回应",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-901",
@@ -14801,7 +14862,13 @@
     "comment": "作者的每一句话里都透着那种他想表达的恰当的庸俗，永恒的灵肉之争啊，尼克的角色就是冲突本身，以至于那些悬浮在周围的剧情都可以自动被吸到他身上，继承亨利·詹姆斯，时代的翻云覆雨像窗帘一样轻柔",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-362",
+        "type": "Bloom 式影响",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-962",
@@ -15194,6 +15261,11 @@
         "targetId": "movie-122",
         "type": "待确认",
         "source": "同名作品候选"
+      },
+      {
+        "targetId": "book-192",
+        "type": "分岔轨迹",
+        "source": "手动编辑"
       }
     ]
   },
@@ -16240,7 +16312,13 @@
     "comment": "马尔克回到沉船，在皮伦茨这个不可靠叙述者的眼中，如同奥德修斯回到伊萨卡，死亡仪式的阴影越来越浓，一件件器物被归还，醋栗和变质的蛙腿罐头（马尔克从不拉肚子），猫无需抓住老鼠，它自会躲进万无之无之地，如果诸位读过纳的荣耀，就会意识到两者多么相像又多么残忍地不同，在一个个体仍拥有私人意义的世界，壮举的惨重代价完全由自我选择，而皮伦茨离马尔克如此之近，所有句子都如同迟到十五年的忏悔，一切壮举，无论是体育能力，性的炫耀，十字勋章，都被征用为一种展演，必须有人鼓掌\n",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-540",
+        "type": "分岔轨迹",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-1047",
@@ -17632,6 +17710,11 @@
     "relations": [
       {
         "targetId": "book-1075",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "book-192",
         "type": "共有的母题",
         "source": "手动编辑"
       }
@@ -21575,7 +21658,13 @@
     "comment": "Keep calm and Use psychoanalysis. Sometimes it's just too cruel to admit that the most passive and banal illusion is the reality.",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-900",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-205",
