@@ -54,23 +54,6 @@
     "relations": []
   },
   {
-    "id": "book-5",
-    "title": "目送",
-    "form": "书籍",
-    "formKey": "book",
-    "info": "isbn:9787549550173 pub_year:2014 release_date:2014-01 author:龙应台",
-    "links": [
-      "https://neodb.social/book/5WTbJYu20yYMrPXqqdGVaH",
-      "https://book.douban.com/subject/25809269/"
-    ],
-    "date": "2017-03-19T05:41:42+00:00",
-    "rating": "8",
-    "comment": "",
-    "tags": [],
-    "reviews": [],
-    "relations": []
-  },
-  {
     "id": "book-7",
     "title": "新名字的故事",
     "form": "书籍",
