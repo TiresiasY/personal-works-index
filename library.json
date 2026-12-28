@@ -223,24 +223,6 @@
     "relations": []
   },
   {
-    "id": "book-15",
-    "title": "笑傲江湖（全四册）",
-    "form": "书籍",
-    "formKey": "book",
-    "info": "isbn:9787108006639 pub_year:1994 release_date:1994-05 author:/person/2AxSdxJmOX3D1RXfbsVMEp",
-    "links": [
-      "https://neodb.social/book/4MeJbR7LETU5ABX5LippED",
-      "https://www.goodreads.com/book/show/41044415",
-      "https://book.douban.com/subject/1002299/"
-    ],
-    "date": "2018-04-05T15:13:23+00:00",
-    "rating": "10",
-    "comment": "",
-    "tags": [],
-    "reviews": [],
-    "relations": []
-  },
-  {
     "id": "book-16",
     "title": "我的名字叫红",
     "form": "书籍",
@@ -5180,6 +5162,11 @@
       {
         "targetId": "book-317",
         "type": "风格",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "book-962",
+        "type": "Bloom 式影响",
         "source": "手动编辑"
       }
     ]
@@ -11243,25 +11230,6 @@
     "relations": []
   },
   {
-    "id": "book-681",
-    "title": "债",
-    "form": "书籍",
-    "formKey": "book",
-    "info": "isbn:9787521714265 pub_year:2021 release_date:2021-03 author:[美]大卫·格雷伯（David Graeber）",
-    "links": [
-      "https://neodb.social/book/3YNwt3aEmIfBinf4GzYW6W",
-      "https://book.douban.com/subject/34978654/",
-      "https://www.goodreads.com/book/show/72363134",
-      "https://books.google.com/books?id=X86JzgEACAAJ"
-    ],
-    "date": "2024-04-07T13:04:11+00:00",
-    "rating": "10",
-    "comment": "",
-    "tags": [],
-    "reviews": [],
-    "relations": []
-  },
-  {
     "id": "book-682",
     "title": "野棕榈",
     "form": "书籍",
@@ -14894,7 +14862,13 @@
     "comment": "对塞林格的复写，荒诞与科幻之间只有薄薄一层隔膜，这点让我觉得有些违和，完全锚定在现代的作品总是这样不留痕迹",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-291",
+        "type": "Bloom 式影响",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-963",
