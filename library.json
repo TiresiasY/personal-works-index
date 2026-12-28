@@ -3247,7 +3247,13 @@
     "comment": "好几段都有乔伊斯的影子，当然中心也是乔伊斯的Overplus of Will，读罢十四行诗和历史剧后的绝佳消遣。",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-493",
+        "type": "分岔轨迹",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-180",
@@ -11702,7 +11708,13 @@
     "comment": "我也觉得我需要一个女人的强权统治，seriously",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-370",
+        "type": "直接改编",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-717",
@@ -24042,7 +24054,13 @@
     "comment": "随着女主的头发越来越干燥，她的脸上愈发呈现出隐秘的光泽……她逃离了剧本，走向门扉，结尾，一扇扇门闭合的时候，我觉得此电影致敬的是伟大的The Tempest：波兰斯基放弃了控制，释放了每个人物，前述所有的文本，权力，都让Pan的迷狂取代，两度闪电揭示synchronicity，不仅仅是剧院和现实的同步，也是一切表观和赤裸的内部的同步",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-716",
+        "type": "直接改编",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-371",
