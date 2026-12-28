@@ -37,24 +37,6 @@
     "relations": []
   },
   {
-    "id": "book-3",
-    "title": "撒哈拉的故事",
-    "form": "书籍",
-    "formKey": "book",
-    "info": "isbn:9787530211113 pub_year:2011 release_date:2011-01 author:/person/0ZHCJLUJkwfPpitLPWFYyj",
-    "links": [
-      "https://neodb.social/book/1FlCxRAHt6zEmmUfaNuQ6E",
-      "https://book.douban.com/subject/6710437/",
-      "https://www.goodreads.com/book/show/25207441"
-    ],
-    "date": "2017-03-19T05:41:17+00:00",
-    "rating": "8",
-    "comment": "",
-    "tags": [],
-    "reviews": [],
-    "relations": []
-  },
-  {
     "id": "book-4",
     "title": "摆渡人",
     "form": "书籍",
@@ -83,23 +65,6 @@
     ],
     "date": "2017-03-19T05:41:42+00:00",
     "rating": "8",
-    "comment": "",
-    "tags": [],
-    "reviews": [],
-    "relations": []
-  },
-  {
-    "id": "book-6",
-    "title": "人间失格",
-    "form": "书籍",
-    "formKey": "book",
-    "info": "isbn:9787506380263 pub_year:2015 release_date:2015-08 author:太宰治",
-    "links": [
-      "https://neodb.social/book/4U3CYuThhIpY97mO5G9NOA",
-      "https://book.douban.com/subject/26647769/"
-    ],
-    "date": "2017-03-19T05:42:26+00:00",
-    "rating": "10",
     "comment": "",
     "tags": [],
     "reviews": [],
@@ -5034,7 +4999,13 @@
     "comment": "一边读臭名昭著（？）的芬尼根守灵夜一边读的这本，结果发现出人意料地好读，文学也有相对论啊；几个有意思的点：技术的绝对至上和人们将其解构的倾向（这一系列二元组中最明显的是代表这凛然的体系的鞭痕，此外还有武器和糖果，牙膏陷入海湾，开篇横向的疏散场景和尾部纵向的电梯）；必然的秩序（即万有引力，或者delta t）以及个人尝试利用混乱打破的经历（秽物：斯洛索普的马桶之旅；罗杰·摩西哥闯入石油议会撒尿；粪便与黑色装置）；条件反射（代表体系构造的行为模式，出现在一系列行为古怪的动物身上，狗，章鱼，黑猩猩和斯洛索普以及上校拟态的猪）还有追寻本身所具有的不可到达性（各个人物的结局）虹是种废墟上漂浮的虚幻",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-535",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-279",
@@ -24836,7 +24807,13 @@
     "comment": "我总觉得，那些想要自己的造物last forever的人，才是最需要与人连接的人，渴望被记住的愿望如那些玻璃房子，而习惯营造的那无数具身化了的爱，又怎么可能在一夜间被抹去呢？冲突因此形成，因此有了宗教、战争、众多形似神异的叙事，或许一切都是注意力的问题，一切都是传递与接收的问题：片中，没有一场真正普遍的风暴，美丽的爱尔兰是隔绝在海洋上的绿宝石",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-494",
+        "type": "共有的人物原型",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-433",
@@ -25952,7 +25929,13 @@
     "comment": "不仅仅是犯罪片，毕竟整个案件逐渐变成了一个黑洞一般的庞然大物，吞噬着所有妄图凝视它的人的注意力——我是希望他是凶手，还是希望它快点结束？",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-432",
+        "type": "共有的人物原型",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-495",
@@ -26741,7 +26724,13 @@
     "comment": "用概念打败观众的电影，当你看到流线型的子弹头看见cyber taxi，有谁没有这一部分底层代码？真正的and if a double-decker bus, crashes into us，地下俱乐部那段特别有嬉皮士风味，而当你意识到交通工具和色情两者超乎想象的相似性，一切显得如此顺理成章，清晰明了，从mile high club到电车痴汉…Virillio说现代性是速度革命，所有的军事不扩散条约不过是让庞大的系统慢下来，他是对的，因为迅捷已经是一种奇迹",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-278",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "tv-1",
