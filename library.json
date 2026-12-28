@@ -5939,6 +5939,11 @@
         "targetId": "movie-164",
         "type": "待确认",
         "source": "评论中明确标出的作品名"
+      },
+      {
+        "targetId": "tv-44",
+        "type": "叙事设置",
+        "source": "手动编辑"
       }
     ]
   },
@@ -10768,7 +10773,13 @@
     "comment": "",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-878",
+        "type": "Bloom 式影响",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-633",
@@ -13832,6 +13843,11 @@
         "targetId": "book-791",
         "type": "叙事设置",
         "source": "评论中明确标出的作品名"
+      },
+      {
+        "targetId": "book-629",
+        "type": "Bloom 式影响",
+        "source": "手动编辑"
       }
     ]
   },
@@ -27512,7 +27528,13 @@
     "comment": "雷蒙德钱德勒+日式冷幽默",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-328",
+        "type": "叙事设置",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "tv-50",
