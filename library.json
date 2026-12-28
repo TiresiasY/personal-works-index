@@ -2611,23 +2611,6 @@
     "relations": []
   },
   {
-    "id": "book-146",
-    "title": "我的名字叫红",
-    "form": "书籍",
-    "formKey": "book",
-    "info": "isbn:9787208133211 pub_year:2016 release_date:2016-01 author:[土耳其] 奥尔罕·帕慕克",
-    "links": [
-      "https://neodb.social/book/6j2rD6R5xmxFFkvhZf4qxf",
-      "https://book.douban.com/subject/26639310/"
-    ],
-    "date": "2020-01-03T08:51:10+00:00",
-    "rating": "10",
-    "comment": "",
-    "tags": [],
-    "reviews": [],
-    "relations": []
-  },
-  {
     "id": "book-147",
     "title": "少年维特的烦恼",
     "form": "书籍",
@@ -3064,6 +3047,11 @@
         "targetId": "book-888",
         "type": "风格",
         "source": "评论中明确标出的作品名"
+      },
+      {
+        "targetId": "movie-183",
+        "type": "共有的母题",
+        "source": "手动编辑"
       }
     ]
   },
@@ -3793,24 +3781,6 @@
     "date": "2020-08-25T12:48:33+00:00",
     "rating": "8",
     "comment": "我以前没读过非洲文学，这次感觉真是纯净又痛苦，意象和拉美一样丰富，却没有眼花缭乱的感觉，只是像一个人用刀缓缓破开皮肤给人带来的晕眩感。真是苦痛的大地。",
-    "tags": [],
-    "reviews": [],
-    "relations": []
-  },
-  {
-    "id": "book-209",
-    "title": "鼠疫",
-    "form": "书籍",
-    "formKey": "book",
-    "info": "isbn:9787805677316 pub_year:1997 release_date:1997-12 author:[法] 阿尔贝·加缪",
-    "links": [
-      "https://neodb.social/book/28yojQwXfeWX7H6Dpmo5zo",
-      "https://eggplant.place/book/2sSsdBnAlCz5UWnbzXTVcS",
-      "https://book.douban.com/subject/1056023/"
-    ],
-    "date": "2020-08-25T13:29:13+00:00",
-    "rating": "10",
-    "comment": "",
     "tags": [],
     "reviews": [],
     "relations": []
@@ -10137,6 +10107,11 @@
         "targetId": "book-71",
         "type": "Bloom 式影响",
         "source": "手动编辑"
+      },
+      {
+        "targetId": "book-762",
+        "type": "共有的母题",
+        "source": "手动编辑"
       }
     ]
   },
@@ -10717,23 +10692,6 @@
         "source": "手动编辑"
       }
     ]
-  },
-  {
-    "id": "book-633",
-    "title": "太阳与铁",
-    "form": "书籍",
-    "formKey": "book",
-    "info": "isbn:9787510830365 pub_year:2015 release_date:2015-01 author:[日] 三岛由纪夫",
-    "links": [
-      "https://neodb.social/book/5ksLJOI3eaZHxLj2XHG6Ix",
-      "https://book.douban.com/subject/25910231/"
-    ],
-    "date": "2023-12-11T02:33:40+00:00",
-    "rating": "",
-    "comment": "",
-    "tags": [],
-    "reviews": [],
-    "relations": []
   },
   {
     "id": "book-634",
@@ -12422,6 +12380,11 @@
       {
         "targetId": "book-71",
         "type": "共有的人物原型",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "book-591",
+        "type": "共有的母题",
         "source": "手动编辑"
       }
     ]
@@ -21141,7 +21104,13 @@
     "comment": "真的有种后窗的感觉，也令人想起萨特所说那个对着钥匙孔的家伙，多少种虚拟和可能性，我们如此轻而易举就能介入他人的生活",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "imp-d5e96d0a-6247-4de5-93aa-d9e209afa466",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-173",
@@ -21380,7 +21349,13 @@
     "comment": "呃……总之我明白分两部是因为前文讲侠后文讲禅，但要有这个效果不如看一套《丰饶之海》。光影非常非常好，表达晕眩和动态时的散光和快速切换几乎让我原谅剧情了",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-168",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-184",
@@ -28815,7 +28790,13 @@
     "comment": "",
     "tags": [],
     "reviews": [],
-    "relations": [],
+    "relations": [
+      {
+        "targetId": "movie-172",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ],
     "id": "imp-d5e96d0a-6247-4de5-93aa-d9e209afa466"
   }
 ]
