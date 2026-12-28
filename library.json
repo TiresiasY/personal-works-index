@@ -5195,6 +5195,11 @@
         "targetId": "book-962",
         "type": "Bloom 式影响",
         "source": "手动编辑"
+      },
+      {
+        "targetId": "movie-373",
+        "type": "结构的相似性",
+        "source": "手动编辑"
       }
     ]
   },
@@ -24212,7 +24217,13 @@
     "comment": "体感像是：赛巴尔德版本的《捉香蕉鱼最好的日子》。不过对“困境”其实描摹得太实在了，有时抑郁只是条毫无来由的黑犬，毛皮被从裂缝中渗出的短暂阳光照亮，而阳光不解其意\n就配乐来讲，Tender is the night出现的时机比Under Pressure正确太多太多，前者如此克制，哀伤，小心翼翼，且困惑",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-291",
+        "type": "结构的相似性",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-379",
