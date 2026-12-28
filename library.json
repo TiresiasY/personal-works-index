@@ -2736,6 +2736,11 @@
         "targetId": "book-425",
         "type": "结构的相似性",
         "source": "手动编辑"
+      },
+      {
+        "targetId": "book-975",
+        "type": "叙事设置",
+        "source": "手动编辑"
       }
     ]
   },
@@ -12022,6 +12027,11 @@
         "targetId": "book-399",
         "type": "Bloom 式影响",
         "source": "手动编辑"
+      },
+      {
+        "targetId": "book-894",
+        "type": "结构的相似性",
+        "source": "手动编辑"
       }
     ]
   },
@@ -13900,7 +13910,13 @@
     "comment": "相当不拉美化，语言大于结构……导致故事并不真正让人印象深刻，我想Mariana Enriquez继承了很多他的风格，但更直白和残忍",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-742",
+        "type": "结构的相似性",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-895",
@@ -15052,6 +15068,11 @@
     "relations": [
       {
         "targetId": "tv-14",
+        "type": "叙事设置",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "book-151",
         "type": "叙事设置",
         "source": "手动编辑"
       }
