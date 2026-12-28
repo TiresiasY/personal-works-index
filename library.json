@@ -11202,23 +11202,6 @@
     "relations": []
   },
   {
-    "id": "book-679",
-    "title": "深入北方的小路",
-    "form": "书籍",
-    "formKey": "book",
-    "info": "isbn:9787573505125 pub_year:2023 release_date:2023-08 author:[澳]理查德·弗兰纳根",
-    "links": [
-      "https://neodb.social/book/6lPv0rntNBE0Z2RY6a5vXu",
-      "https://book.douban.com/subject/36446873/"
-    ],
-    "date": "2024-04-01T11:17:48+00:00",
-    "rating": "10",
-    "comment": "",
-    "tags": [],
-    "reviews": [],
-    "relations": []
-  },
-  {
     "id": "book-680",
     "title": "疯狂的尿酸",
     "form": "书籍",
