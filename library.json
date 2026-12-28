@@ -1328,6 +1328,11 @@
         "targetId": "book-591",
         "type": "Bloom 式影响",
         "source": "手动编辑"
+      },
+      {
+        "targetId": "book-762",
+        "type": "共有的人物原型",
+        "source": "手动编辑"
       }
     ]
   },
@@ -12306,7 +12311,13 @@
     "comment": "鲁滨孙那一篇和图尼埃如此地异曲同工；宇宙博弈论那篇是一个真理，不是一个fiction",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-71",
+        "type": "共有的人物原型",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-763",
