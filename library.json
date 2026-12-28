@@ -1148,23 +1148,6 @@
     "relations": []
   },
   {
-    "id": "book-64",
-    "title": "基督山伯爵",
-    "form": "书籍",
-    "formKey": "book",
-    "info": "isbn:9787532712243 pub_year:1991 release_date:1991 author:大仲马",
-    "links": [
-      "https://neodb.social/book/1jQVzdSlbXWPMetFBuqtPJ",
-      "https://book.douban.com/subject/1085860/"
-    ],
-    "date": "2018-08-06T15:00:15+00:00",
-    "rating": "10",
-    "comment": "我爱伯爵。",
-    "tags": [],
-    "reviews": [],
-    "relations": []
-  },
-  {
     "id": "book-65",
     "title": "福尔摩斯探案全集（上中下）",
     "form": "书籍",
