@@ -325,7 +325,13 @@
     "comment": "虽然很多人都觉得这部写的很差 但我是真的很喜欢那种情景感 也很喜欢佐布里斯特...",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-60",
+        "type": "直接改编",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-22",
@@ -18731,7 +18737,13 @@
     "comment": "",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-21",
+        "type": "直接改编",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-61",
