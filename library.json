@@ -17701,6 +17701,11 @@
         "targetId": "book-192",
         "type": "共有的母题",
         "source": "手动编辑"
+      },
+      {
+        "targetId": "movie-418",
+        "type": "结构的相似性",
+        "source": "手动编辑"
       }
     ]
   },
@@ -24490,6 +24495,11 @@
         "targetId": "book-388",
         "type": "待确认",
         "source": "评论中明确标出的作品名"
+      },
+      {
+        "targetId": "movie-18",
+        "type": "结构的相似性",
+        "source": "手动编辑"
       }
     ]
   },
