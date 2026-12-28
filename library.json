@@ -3628,24 +3628,6 @@
     "relations": []
   },
   {
-    "id": "book-198",
-    "title": "小径分岔的花园",
-    "form": "书籍",
-    "formKey": "book",
-    "info": "isbn:9787532762897 pub_year:2015 release_date:2015-07 author:[阿根廷] 豪·路·博尔赫斯",
-    "links": [
-      "https://neodb.social/book/0kdDURpenazhFe1UckO2LN",
-      "https://www.goodreads.com/book/show/29955900",
-      "https://book.douban.com/subject/25796120/"
-    ],
-    "date": "2020-08-18T04:21:41+00:00",
-    "rating": "10",
-    "comment": "",
-    "tags": [],
-    "reviews": [],
-    "relations": []
-  },
-  {
     "id": "book-199",
     "title": "奇想·天动",
     "form": "书籍",
@@ -5414,7 +5396,13 @@
     "comment": "精彩……“所有的悼词都是一副自画像”“时间向前延长，通往爱或者死亡”。一看就是精神分析+陀派人士（与（尤其是）纳博科夫形成了鲜明对比），两人解读诗歌的风格同样差异很大，布罗茨基就连记忆中也充斥着心灵的低语",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-416",
+        "type": "结构的相似性",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-305",
@@ -7403,7 +7391,13 @@
     "comment": "颇有布罗茨基味。（原来互相不待见吗，但切入点和那种突发的深入都有布罗茨基的风范，只是还不如他那么一针见血！）",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-304",
+        "type": "结构的相似性",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-417",
