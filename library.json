@@ -13194,6 +13194,11 @@
         "targetId": "book-480",
         "type": "共有的人物原型",
         "source": "手动编辑"
+      },
+      {
+        "targetId": "movie-106",
+        "type": "共有的人物原型",
+        "source": "手动编辑"
       }
     ]
   },
@@ -19733,6 +19738,11 @@
       {
         "targetId": "movie-256",
         "type": "共有的母题",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "book-839",
+        "type": "共有的人物原型",
         "source": "手动编辑"
       }
     ]
