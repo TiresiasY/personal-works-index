@@ -1521,7 +1521,13 @@
     "comment": "",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-299",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-87",
@@ -2826,6 +2832,11 @@
         "targetId": "movie-504",
         "type": "待确认",
         "source": "同名作品候选"
+      },
+      {
+        "targetId": "book-164",
+        "type": "风格",
+        "source": "手动编辑"
       }
     ]
   },
@@ -2944,7 +2955,13 @@
     "comment": "早期作品有種單純的靈氣，描摹景物有種荷馬的感覺，後期像是打開知覺之門一般，神秘氣息扶摇而上。",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-158",
+        "type": "风格",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-165",
@@ -3241,11 +3258,6 @@
     "tags": [],
     "reviews": [],
     "relations": [
-      {
-        "targetId": "book-493",
-        "type": "分岔轨迹",
-        "source": "手动编辑"
-      },
       {
         "targetId": "book-493",
         "type": "共有的人物原型",
@@ -5339,7 +5351,13 @@
     "comment": "这本说的就好像是附着在物件和事件上的激情，无论是令人颤抖的仇恨、历史或者是神秘的体系。因为这支箭只能命中一个目标，周围的一切必然是残缺不全的。",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-86",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-300",
@@ -9140,7 +9158,13 @@
     "comment": "这就是加州 隐喻意味上的加州 人们只会在这里碰面一次 大自然像是古老中世纪的遗迹 接触的瞬间它们又落入画布 我们听到烈酒一般动人的消息传来 真希望人人都能感受到它",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-1082",
+        "type": "Meta 层面联系",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-527",
@@ -17089,7 +17113,13 @@
     "comment": "I love how hippies call all parts of their life a kind of ‘trip’, which means there will be an end and you can start again. This consciousness lost drastically and inevitably after 更正统的雅痞年代，在互联网出现后更是上古遗迹，因人不再能通过改变自己的生活方式改变制度，或许人从来不能，只是一度相信自己可能。",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-526",
+        "type": "Meta 层面联系",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-1083",
