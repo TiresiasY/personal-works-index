@@ -4883,6 +4883,11 @@
         "targetId": "movie-267",
         "type": "共有的母题",
         "source": "手动编辑"
+      },
+      {
+        "targetId": "movie-370",
+        "type": "共有的母题",
+        "source": "手动编辑"
       }
     ]
   },
@@ -24302,6 +24307,11 @@
       {
         "targetId": "book-716",
         "type": "直接改编",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "book-273",
+        "type": "共有的母题",
         "source": "手动编辑"
       }
     ]
