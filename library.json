@@ -8896,6 +8896,11 @@
         "targetId": "music-3",
         "type": "共有的人物原型",
         "source": "手动编辑"
+      },
+      {
+        "targetId": "book-803",
+        "type": "共有的人物原型",
+        "source": "手动编辑"
       }
     ]
   },
@@ -12986,6 +12991,11 @@
       {
         "targetId": "movie-324",
         "type": "共有的母题",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "book-506",
+        "type": "共有的人物原型",
         "source": "手动编辑"
       }
     ]
