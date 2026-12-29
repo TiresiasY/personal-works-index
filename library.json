@@ -2978,7 +2978,13 @@
     "comment": "三島真是......日本的內核，西方的筆法。凝視的負擔，距離的美好，以及落幕的時代。紅樓夢一般的感覺。",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-954",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-166",
@@ -14877,6 +14883,11 @@
     "relations": [
       {
         "targetId": "book-451",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "book-165",
         "type": "共有的母题",
         "source": "手动编辑"
       }
