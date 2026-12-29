@@ -7176,6 +7176,11 @@
         "targetId": "book-742",
         "type": "Bloom 式影响",
         "source": "手动编辑"
+      },
+      {
+        "targetId": "movie-493",
+        "type": "Bloom 式影响",
+        "source": "手动编辑"
       }
     ]
   },
@@ -26194,7 +26199,13 @@
     "comment": "很少见到的老派克苏鲁片，对连环杀手的设定非常严谨",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-399",
+        "type": "Bloom 式影响",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-494",
