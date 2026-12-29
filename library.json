@@ -2519,7 +2519,13 @@
     "comment": "",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-647",
+        "type": "批评 / 回应",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-141",
@@ -10707,7 +10713,13 @@
     "comment": "是的 我们既不忍心看到苦难也无法当耶稣基督",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-1061",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-623",
@@ -11048,7 +11060,13 @@
     "comment": "作者太会玩梗了！",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-140",
+        "type": "批评 / 回应",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-648",
@@ -16785,7 +16803,13 @@
     "comment": "美国竟也可以如此纤细而潮湿，人们忘记了执念却依然被它牵引着，一个个不可靠的叙事者，充满惶惑的徘徊，戛然而止的纯真，然而，其中又像是镶嵌着宝石一样，留存着圆满的时刻：只需要埋在被窝里喝茶的周日上午，如一场劫后余生；亮蓝色的黄昏伴随着正在褪去的高烧，崩塌已经发生并显得足够遥远，心灵与伤口之间的一道乳白薄膜",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-622",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-1062",
@@ -26840,7 +26864,13 @@
     "comment": "",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "imp-dacff93d-327b-4cdd-9220-36201a596f8d",
+        "type": "直接改编",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-528",
@@ -29120,7 +29150,13 @@
     "comment": "沉稳流畅的纪实作品，没有一刻我不在想如果这种致命的病毒来到世界中心的大城市会是如何。",
     "tags": [],
     "reviews": [],
-    "relations": [],
+    "relations": [
+      {
+        "targetId": "movie-527",
+        "type": "直接改编",
+        "source": "手动编辑"
+      }
+    ],
     "id": "imp-dacff93d-327b-4cdd-9220-36201a596f8d"
   },
   {
