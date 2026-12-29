@@ -1811,7 +1811,13 @@
     "comment": "有趣",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-596",
+        "type": "共同的特定场景",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-103",
@@ -10217,6 +10223,11 @@
         "targetId": "book-250",
         "type": "共有的人物原型",
         "source": "手动编辑"
+      },
+      {
+        "targetId": "book-102",
+        "type": "共同的特定场景",
+        "source": "手动编辑"
       }
     ]
   },
@@ -11317,7 +11328,13 @@
     "comment": "",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-876",
+        "type": "结构的相似性",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-686",
@@ -11472,7 +11489,13 @@
     "comment": "看完之后我完全相信刘易斯卡罗尔是pedo了I just know it",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-100",
+        "type": "共同的特定场景",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-698",
@@ -13721,7 +13744,13 @@
     "comment": "第二部分像是《告别圆舞曲》和帕维奇的混合，鉴于后者也是塞尔维亚人，这其中的确有种文化共性营造的荒诞，又因为帕维奇正是开创了这种自导自演的词典小说的人之一，我想这不完全是幻觉。温泉酒店/疗养院是很适合群像故事上演的空间，而且因为它营造的人为隔绝，天然地亲近疾病、衰老和奇遇。但我仍然觉得，作者太迷恋叙事了，能够察觉到她在努力地用故事的风格和形式表达自我存在，之前看她其他的书也有如此感受，无论主题是女性还是流亡者，如果你把一切都说出来，就失去了沉默，而沉默有沉默的力量。",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-685",
+        "type": "结构的相似性",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-877",
@@ -15489,7 +15518,13 @@
     "comment": "妳像一句美麗的口號揮不去\r\n我喜歡對於食材的細節化處理，這些異國的感官刺激是體制遷移的最直接描寫\r\n同一種手法作者從不用兩次，塔尼舅舅在最後一次獲得布料後活了下去，走向空無，而班在最後一次旅程的過程中記憶起了他試圖遺忘的一切，歷史在死前的清明中重新出現幾乎是一個獨裁者的主題",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "music-16",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-995",
@@ -19660,7 +19695,13 @@
     "comment": "回味无穷",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-697",
+        "type": "共同的特定场景",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-101",
@@ -21134,7 +21175,7 @@
     ],
     "date": "2021-04-30T13:25:12+00:00",
     "rating": "6",
-    "comment": "我就不是个会被恐怖片吓到的人……但吓到了我对象所以还算值呢（…",
+    "comment": "我就不是个会被恐怖片吓到的人……",
     "tags": [],
     "reviews": [],
     "relations": []
@@ -21832,7 +21873,13 @@
     "comment": "鹅，写了一长段全删了。留下：残忍的创痛是自性的一部分。",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-334",
+        "type": "Bloom 式影响",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-207",
@@ -23679,6 +23726,11 @@
         "targetId": "book-161",
         "type": "结构的相似性",
         "source": "评论中明确标出的作品名"
+      },
+      {
+        "targetId": "movie-206",
+        "type": "Bloom 式影响",
+        "source": "手动编辑"
       }
     ]
   },
@@ -28434,7 +28486,13 @@
     "comment": "",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-994",
+        "type": "共有的母题",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "music-17",
