@@ -87,7 +87,18 @@
     "comment": "",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-12",
+        "type": "同系列的作品",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "book-22",
+        "type": "待确认",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-9",
@@ -157,7 +168,13 @@
     "comment": "",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-8",
+        "type": "同系列的作品",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-13",
@@ -333,7 +350,13 @@
     "comment": "",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "book-8",
+        "type": "待确认",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "book-23",
