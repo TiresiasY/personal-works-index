@@ -24185,7 +24185,13 @@
     "comment": "この作品のグロ描写はあまりに定型的で、ベルイマンに勝てる本物のファミリーカルトはまだ誰も作っていないと思う。",
     "tags": [],
     "reviews": [],
-    "relations": []
+    "relations": [
+      {
+        "targetId": "movie-384",
+        "type": "Bloom 式影响",
+        "source": "手动编辑"
+      }
+    ]
   },
   {
     "id": "movie-368",
@@ -24390,6 +24396,11 @@
       {
         "targetId": "movie-452",
         "type": "批评 / 回应",
+        "source": "手动编辑"
+      },
+      {
+        "targetId": "movie-367",
+        "type": "Bloom 式影响",
         "source": "手动编辑"
       }
     ]
